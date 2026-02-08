@@ -1,0 +1,87 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="metalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a5d8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#9a85b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5a5a7a;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+      <feOffset dx="1" dy="1" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.5"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Left handle (top circle) -->
+  <circle cx="50" cy="55" r="14" 
+          fill="none" 
+          stroke="url(#metalGradient)" 
+          stroke-width="3.5"
+          filter="url(#shadow)"/>
+
+  <!-- Right handle (top circle) -->
+  <circle cx="150" cy="55" r="14" 
+          fill="none" 
+          stroke="url(#metalGradient)" 
+          stroke-width="3.5"
+          filter="url(#shadow)"/>
+
+  <!-- Left blade top (long pointed) -->
+  <path d="M 64 55 L 85 20 L 95 60 Z" 
+        fill="url(#metalGradient)" 
+        stroke="#3a3a5a" 
+        stroke-width="2"
+        filter="url(#shadow)"/>
+
+  <!-- Left blade bottom (long pointed) -->
+  <path d="M 64 55 L 85 90 L 95 60 Z" 
+        fill="url(#metalGradient)" 
+        stroke="#3a3a5a" 
+        stroke-width="2"
+        filter="url(#shadow)"/>
+
+  <!-- Right blade top (long pointed) -->
+  <path d="M 136 55 L 115 20 L 105 60 Z" 
+        fill="url(#metalGradient)" 
+        stroke="#3a3a5a" 
+        stroke-width="2"
+        filter="url(#shadow)"/>
+
+  <!-- Right blade bottom (long pointed) -->
+  <path d="M 136 55 L 115 90 L 105 60 Z" 
+        fill="url(#metalGradient)" 
+        stroke="#3a3a5a" 
+        stroke-width="2"
+        filter="url(#shadow)"/>
+
+  <!-- Center pivot screw - larger and more visible -->
+  <circle cx="100" cy="60" r="7" 
+          fill="#4a4a6a" 
+          stroke="#d4a5d8" 
+          stroke-width="2"
+          filter="url(#shadow)"/>
+
+  <!-- Screw cross detail -->
+  <line x1="97" y1="60" x2="103" y2="60" stroke="#1a1a3a" stroke-width="1.5" opacity="0.9"/>
+  <line x1="100" y1="57" x2="100" y2="63" stroke="#1a1a3a" stroke-width="1.5" opacity="0.9"/>
+
+  <!-- Blade highlights for shine effect -->
+  <path d="M 70 35 Q 80 25 88 35" 
+        stroke="#e8c4e8" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.7"
+        stroke-linecap="round"/>
+  <path d="M 130 35 Q 120 25 112 35" 
+        stroke="#e8c4e8" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.7"
+        stroke-linecap="round"/>
+</svg>
